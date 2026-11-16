@@ -26,7 +26,7 @@
   "contributors": [
     {
       "login": "Joao208",
-      "contributions": 1133,
+      "contributions": 1175,
       "repositories": [
         ".github",
         "arvore-browser-extensions",
@@ -51,7 +51,7 @@
     },
     {
       "login": "ricardoraposo",
-      "contributions": 466,
+      "contributions": 470,
       "repositories": [
         "arvore-mcp-servers",
         "arvore-pi-extensions",
@@ -87,7 +87,7 @@
     },
     {
       "login": "guilhermebsantiago",
-      "contributions": 158,
+      "contributions": 164,
       "repositories": [
         "arvore-mcp-servers",
         "arvore-pi-extensions",
@@ -102,10 +102,11 @@
     },
     {
       "login": "VitorPiovezan",
-      "contributions": 63,
+      "contributions": 68,
       "repositories": [
         "arvore-mcp-servers",
         "campeao-bot",
+        "leaf",
         "rhm"
       ],
       "name": "Vitor Piovezan",
@@ -114,7 +115,7 @@
     },
     {
       "login": "Jott4",
-      "contributions": 62,
+      "contributions": 66,
       "repositories": [
         "arvore-mcp-servers",
         "arvore-pi-extensions",
@@ -128,7 +129,7 @@
     },
     {
       "login": "umaArtemis",
-      "contributions": 41,
+      "contributions": 49,
       "repositories": [
         "arvore-browser-extensions",
         "arvore-pi-extensions",
@@ -266,6 +267,16 @@
       "name": "Christian Cintra",
       "avatar": "https://avatars.githubusercontent.com/u/43558421?v=4",
       "url": "https://github.com/chriswithH"
+    },
+    {
+      "login": "nazarejose",
+      "contributions": 1,
+      "repositories": [
+        "hive"
+      ],
+      "name": "José Nazaré",
+      "avatar": "https://avatars.githubusercontent.com/u/97924635?v=4",
+      "url": "https://github.com/nazarejose"
     },
     {
       "login": "victorgabrieldeon",
