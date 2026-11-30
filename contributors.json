@@ -26,7 +26,7 @@
   "contributors": [
     {
       "login": "Joao208",
-      "contributions": 1190,
+      "contributions": 1192,
       "repositories": [
         ".github",
         "arvore-browser-extensions",
@@ -51,7 +51,7 @@
     },
     {
       "login": "ricardoraposo",
-      "contributions": 479,
+      "contributions": 492,
       "repositories": [
         "arvore-mcp-servers",
         "arvore-pi-extensions",
@@ -87,7 +87,7 @@
     },
     {
       "login": "guilhermebsantiago",
-      "contributions": 166,
+      "contributions": 168,
       "repositories": [
         "arvore-mcp-servers",
         "arvore-pi-extensions",
@@ -129,7 +129,7 @@
     },
     {
       "login": "umaArtemis",
-      "contributions": 52,
+      "contributions": 53,
       "repositories": [
         "arvore-browser-extensions",
         "arvore-pi-extensions",
@@ -173,8 +173,9 @@
     },
     {
       "login": "coutinhomm",
-      "contributions": 12,
+      "contributions": 13,
       "repositories": [
+        "arvore-mcp-servers",
         "bug-jar",
         "hive-extensions",
         "leaf",
