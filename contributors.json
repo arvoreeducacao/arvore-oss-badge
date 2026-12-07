@@ -18,6 +18,7 @@
     "hive-extensions",
     "leaf",
     "partner-api-examples",
+    "propolis",
     "rhm",
     "screenbook",
     "seedling",
@@ -26,7 +27,7 @@
   "contributors": [
     {
       "login": "Joao208",
-      "contributions": 1192,
+      "contributions": 1256,
       "repositories": [
         ".github",
         "arvore-browser-extensions",
@@ -40,6 +41,7 @@
         "graphrag-sql",
         "hive",
         "leaf",
+        "propolis",
         "rhm",
         "screenbook",
         "seedling",
@@ -51,7 +53,7 @@
     },
     {
       "login": "ricardoraposo",
-      "contributions": 492,
+      "contributions": 497,
       "repositories": [
         "arvore-mcp-servers",
         "arvore-pi-extensions",
@@ -129,7 +131,7 @@
     },
     {
       "login": "umaArtemis",
-      "contributions": 53,
+      "contributions": 58,
       "repositories": [
         "arvore-browser-extensions",
         "arvore-pi-extensions",
@@ -228,6 +230,16 @@
       "name": "Jones",
       "avatar": "https://avatars.githubusercontent.com/u/8527697?v=4",
       "url": "https://github.com/jsvitolo"
+    },
+    {
+      "login": "manfredini-breno",
+      "contributions": 3,
+      "repositories": [
+        "screenbook"
+      ],
+      "name": "Breno M.",
+      "avatar": "https://avatars.githubusercontent.com/u/208813900?v=4",
+      "url": "https://github.com/manfredini-breno"
     },
     {
       "login": "henriqueberlesi",
