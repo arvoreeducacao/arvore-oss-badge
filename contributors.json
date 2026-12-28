@@ -9,7 +9,6 @@
     "arvore-theme",
     "bug-jar",
     "campeao-bot",
-    "colmeia",
     "docusaurus-to-md",
     "download",
     "exftp",
@@ -21,13 +20,12 @@
     "propolis",
     "rhm",
     "screenbook",
-    "seedling",
     "understudy"
   ],
   "contributors": [
     {
       "login": "Joao208",
-      "contributions": 1636,
+      "contributions": 1215,
       "repositories": [
         ".github",
         "arvore-browser-extensions",
@@ -36,7 +34,6 @@
         "arvore-pi-extensions",
         "arvore-theme",
         "bug-jar",
-        "colmeia",
         "docusaurus-to-md",
         "graphrag-sql",
         "hive",
@@ -44,7 +41,6 @@
         "propolis",
         "rhm",
         "screenbook",
-        "seedling",
         "understudy"
       ],
       "name": "João Augusto",
@@ -53,7 +49,7 @@
     },
     {
       "login": "ricardoraposo",
-      "contributions": 492,
+      "contributions": 499,
       "repositories": [
         "arvore-mcp-servers",
         "arvore-pi-extensions",
@@ -71,11 +67,10 @@
     },
     {
       "login": "guilhermebsantiago",
-      "contributions": 350,
+      "contributions": 186,
       "repositories": [
         "arvore-mcp-servers",
         "arvore-pi-extensions",
-        "colmeia",
         "hive",
         "hive-extensions",
         "leaf",
@@ -87,14 +82,13 @@
     },
     {
       "login": "rafaelandrade",
-      "contributions": 199,
+      "contributions": 174,
       "repositories": [
         "arvore-mcp-servers",
         "arvore-pi-extensions",
         "hive",
         "leaf",
         "rhm",
-        "seedling",
         "understudy"
       ],
       "name": null,
@@ -102,8 +96,22 @@
       "url": "https://github.com/rafaelandrade"
     },
     {
+      "login": "VitorPiovezan",
+      "contributions": 80,
+      "repositories": [
+        "arvore-mcp-servers",
+        "campeao-bot",
+        "leaf",
+        "propolis",
+        "rhm"
+      ],
+      "name": "Vitor Piovezan",
+      "avatar": "https://avatars.githubusercontent.com/u/56170034?v=4",
+      "url": "https://github.com/VitorPiovezan"
+    },
+    {
       "login": "Jott4",
-      "contributions": 70,
+      "contributions": 72,
       "repositories": [
         "arvore-mcp-servers",
         "arvore-pi-extensions",
@@ -117,23 +125,11 @@
       "url": "https://github.com/Jott4"
     },
     {
-      "login": "VitorPiovezan",
-      "contributions": 70,
-      "repositories": [
-        "arvore-mcp-servers",
-        "campeao-bot",
-        "leaf",
-        "rhm"
-      ],
-      "name": "Vitor Piovezan",
-      "avatar": "https://avatars.githubusercontent.com/u/56170034?v=4",
-      "url": "https://github.com/VitorPiovezan"
-    },
-    {
       "login": "umaArtemis",
-      "contributions": 59,
+      "contributions": 60,
       "repositories": [
         "arvore-browser-extensions",
+        "arvore-mcp-servers",
         "arvore-pi-extensions",
         "leaf",
         "propolis",
