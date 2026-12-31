@@ -52,7 +52,7 @@ ${place(displayName, { size: nameSize, weight: 'bold', x: MARGIN, baseline: 348,
 ${name ? place(handleLine, { size: 30, weight: 'regular', x: MARGIN, baseline: 398, fill: colors.teal }) : ''}
 <rect x="${MARGIN}" y="446" width="120" height="4" rx="2" fill="${colors.teal}"/>
 ${place(summary, { size: 26, weight: 'regular', x: MARGIN, baseline: 508, fill: '#8FB3BC' })}
-${place('github.com/arvoreeducacao', { size: 24, weight: 'bold', x: MARGIN, baseline: 556, fill: '#4E7683' })}
+${place('github.com/arvoreeducacao-oss', { size: 24, weight: 'bold', x: MARGIN, baseline: 556, fill: '#4E7683' })}
 </svg>
 `
 }

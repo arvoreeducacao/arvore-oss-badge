@@ -6,7 +6,8 @@ import { collectContributors, profile } from './contributors.js'
 import { mark, colors } from './brand.js'
 import { renderSite, renderFavicon } from './site.js'
 
-const ORG = process.env.ARVORE_ORG || 'arvoreeducacao'
+const ORGS = (process.env.ARVORE_ORG || 'arvoreeducacao-oss,arvoreeducacao').split(',')
+const ORG = ORGS[0]
 
 async function toPng(svg, background) {
   const { Resvg } = await import('@resvg/resvg-js')
@@ -56,7 +57,7 @@ async function refresh() {
   await mkdir('cards', { recursive: true })
   await mkdir('endpoint', { recursive: true })
 
-  const { repositories, contributors } = await collectContributors(ORG)
+  const { repositories, contributors } = await collectContributors(ORGS)
   console.log(`${contributors.length} contributors across ${repositories.length} public repositories`)
 
   const roster = []
