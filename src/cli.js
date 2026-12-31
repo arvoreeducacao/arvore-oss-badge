@@ -6,7 +6,7 @@ import { collectContributors, profile } from './contributors.js'
 import { mark, colors } from './brand.js'
 import { renderSite, renderFavicon } from './site.js'
 
-const ORG = process.env.ARVORE_ORG || 'arvoreeducacao'
+const ORG = process.env.ARVORE_ORG || 'arvoreeducacao-oss'
 
 async function toPng(svg, background) {
   const { Resvg } = await import('@resvg/resvg-js')

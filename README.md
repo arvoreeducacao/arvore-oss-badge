@@ -1,7 +1,7 @@
 # Árvore OSS Badge
 
 A small site where anyone who contributed to [Árvore's open source
-projects](https://github.com/orgs/arvoreeducacao/repositories?type=source) can
+projects](https://github.com/orgs/arvoreeducacao-oss/repositories?type=source) can
 pick up their own badge and share card. One badge, no tiers: anyone with a
 landed contribution wears the same mark.
 
@@ -35,7 +35,7 @@ straight on their panel.
 ## Using the shared badge without visiting the site
 
 ```markdown
-[![Árvore OSS Contributor](https://oss.arvore.com.br/badges/oss-contributor.svg)](https://github.com/arvoreeducacao)
+[![Árvore OSS Contributor](https://oss.arvore.com.br/badges/oss-contributor.svg)](https://github.com/arvoreeducacao-oss)
 ```
 
 Personal badges follow the same shape:
@@ -58,7 +58,7 @@ hours to show up in a README.
 ## How the roster is built
 
 `node src/cli.js refresh` walks every public, non-fork, non-archived repository
-in the `arvoreeducacao` organization, reads each repository's contributor list,
+in the `arvoreeducacao-oss` organization, reads each repository's contributor list,
 sums the contributions per person and drops bots. The result lands in
 `contributors.json`, and the badges, cards, endpoint files and `index.html` are
 regenerated from it.
