@@ -57,12 +57,12 @@ hours to show up in a README.
 
 ## How the roster is built
 
-`node src/cli.js refresh` walks every public, non-fork, non-archived repository
-in the `arvoreeducacao-oss` and `arvoreeducacao` organizations, reads each
-repository's contributor list, sums the contributions per person and drops
-bots. The result lands in
-`contributors.json`, and the badges, cards, endpoint files and `index.html` are
-regenerated from it.
+`node src/cli.js refresh` walks every public, non-fork repository in the
+`arvoreeducacao-oss` and `arvoreeducacao` organizations, reads each repository's
+contributor list, sums the contributions per person and drops bots. Archived
+repositories count too: retiring a project does not take the badge away from the
+people who built it. The result lands in `contributors.json`, and the badges,
+cards, endpoint files and `index.html` are regenerated from it.
 
 The scheduled workflow in `.github/workflows/refresh.yml` runs this weekly and
 commits whatever changed. Nothing to host and nothing to keep alive: the site
