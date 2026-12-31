@@ -31,27 +31,27 @@ export async function publicRepositories(org) {
   const repos = await paged(`${API}/orgs/${org}/repos?type=public&per_page=100`)
   return repos
     .filter((repo) => !repo.fork && !repo.archived && !repo.private)
-    .map((repo) => repo.name)
+    .map((repo) => ({ org, name: repo.name }))
 }
 
-export async function collectContributors(org, { exclude = [] } = {}) {
-  const repos = await publicRepositories(org)
+export async function collectContributors(orgs, { exclude = [] } = {}) {
+  const repos = (await Promise.all(orgs.map(publicRepositories))).flat()
   const people = new Map()
 
-  for (const repo of repos) {
+  for (const { org, name: repo } of repos) {
     const rows = await paged(`${API}/repos/${org}/${repo}/contributors?per_page=100`)
     for (const row of rows) {
       if (row.type === 'Bot' || row.login.endsWith('[bot]')) continue
       if (exclude.includes(row.login)) continue
       const current = people.get(row.login) || { login: row.login, contributions: 0, repositories: [] }
       current.contributions += row.contributions
-      current.repositories.push(repo)
+      if (!current.repositories.includes(repo)) current.repositories.push(repo)
       people.set(row.login, current)
     }
   }
 
   const list = [...people.values()].sort((a, b) => b.contributions - a.contributions || a.login.localeCompare(b.login))
-  return { repositories: repos, contributors: list }
+  return { repositories: [...new Set(repos.map((repo) => repo.name))], contributors: list }
 }
 
 export async function profile(login) {

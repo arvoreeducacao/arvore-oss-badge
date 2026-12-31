@@ -58,8 +58,9 @@ hours to show up in a README.
 ## How the roster is built
 
 `node src/cli.js refresh` walks every public, non-fork, non-archived repository
-in the `arvoreeducacao-oss` organization, reads each repository's contributor list,
-sums the contributions per person and drops bots. The result lands in
+in the `arvoreeducacao-oss` and `arvoreeducacao` organizations, reads each
+repository's contributor list, sums the contributions per person and drops
+bots. The result lands in
 `contributors.json`, and the badges, cards, endpoint files and `index.html` are
 regenerated from it.
 
@@ -76,7 +77,7 @@ GITHUB_TOKEN=$(gh auth token) node src/cli.js refresh     # scan the org, rebuil
 python3 -m http.server 8899 --bind 127.0.0.1              # then open http://127.0.0.1:8899
 ```
 
-`ARVORE_ORG` overrides the organization to scan and `SITE_BASE_URL` overrides
+`ARVORE_ORG` overrides the organizations to scan, separated by commas, and `SITE_BASE_URL` overrides
 the absolute address baked into the copy-paste snippets.
 
 ## Publishing
