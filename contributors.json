@@ -5,7 +5,9 @@
     "apiario",
     "arvore-mcp-servers",
     "arvore-oss-badge",
+    "arvore-pi-extensions",
     "bug-jar",
+    "canopy",
     "colmeia",
     "download",
     "exftp",
@@ -18,18 +20,22 @@
     "propolis",
     "revoada",
     "rhm",
+    "screenbook",
+    "understudy",
     "zumzum"
   ],
   "contributors": [
     {
       "login": "Joao208",
-      "contributions": 843,
+      "contributions": 1323,
       "repositories": [
         ".github",
         "apiario",
         "arvore-mcp-servers",
         "arvore-oss-badge",
+        "arvore-pi-extensions",
         "bug-jar",
+        "canopy",
         "colmeia",
         "download",
         "exftp",
@@ -42,6 +48,8 @@
         "propolis",
         "revoada",
         "rhm",
+        "screenbook",
+        "understudy",
         "zumzum"
       ],
       "name": "João Augusto",
@@ -50,13 +58,16 @@
     },
     {
       "login": "ricardoraposo",
-      "contributions": 272,
+      "contributions": 498,
       "repositories": [
         "arvore-mcp-servers",
+        "arvore-pi-extensions",
         "bug-jar",
+        "canopy",
         "hive",
         "leaf",
-        "rhm"
+        "rhm",
+        "understudy"
       ],
       "name": "Ricardo Raposo",
       "avatar": "https://avatars.githubusercontent.com/u/50217712?v=4",
@@ -64,12 +75,14 @@
     },
     {
       "login": "guilhermebsantiago",
-      "contributions": 175,
+      "contributions": 186,
       "repositories": [
         "arvore-mcp-servers",
+        "arvore-pi-extensions",
         "hive",
         "hive-extensions",
-        "leaf"
+        "leaf",
+        "screenbook"
       ],
       "name": "Guilherme Santiago",
       "avatar": "https://avatars.githubusercontent.com/u/86807475?v=4",
@@ -77,12 +90,15 @@
     },
     {
       "login": "rafaelandrade",
-      "contributions": 74,
+      "contributions": 178,
       "repositories": [
         "arvore-mcp-servers",
+        "arvore-pi-extensions",
+        "canopy",
         "hive",
         "leaf",
-        "rhm"
+        "rhm",
+        "understudy"
       ],
       "name": null,
       "avatar": "https://avatars.githubusercontent.com/u/29763954?v=4",
@@ -90,9 +106,10 @@
     },
     {
       "login": "Jott4",
-      "contributions": 42,
+      "contributions": 72,
       "repositories": [
         "arvore-mcp-servers",
+        "arvore-pi-extensions",
         "hive",
         "leaf",
         "propolis",
@@ -104,12 +121,14 @@
     },
     {
       "login": "umaArtemis",
-      "contributions": 34,
+      "contributions": 55,
       "repositories": [
         "arvore-mcp-servers",
+        "arvore-pi-extensions",
         "leaf",
         "propolis",
-        "rhm"
+        "rhm",
+        "screenbook"
       ],
       "name": "Artemis",
       "avatar": "https://avatars.githubusercontent.com/u/219741073?v=4",
@@ -159,29 +178,31 @@
       "url": "https://github.com/asiniy"
     },
     {
-      "login": "pedro-adas",
-      "contributions": 11,
+      "login": "coutinhomm",
+      "contributions": 13,
       "repositories": [
         "arvore-mcp-servers",
+        "bug-jar",
+        "hive-extensions",
+        "leaf",
+        "screenbook"
+      ],
+      "name": "Mateus",
+      "avatar": "https://avatars.githubusercontent.com/u/83185607?v=4",
+      "url": "https://github.com/coutinhomm"
+    },
+    {
+      "login": "pedro-adas",
+      "contributions": 12,
+      "repositories": [
+        "arvore-mcp-servers",
+        "arvore-pi-extensions",
         "leaf",
         "propolis"
       ],
       "name": "Pedro Adas",
       "avatar": "https://avatars.githubusercontent.com/u/29437772?v=4",
       "url": "https://github.com/pedro-adas"
-    },
-    {
-      "login": "coutinhomm",
-      "contributions": 10,
-      "repositories": [
-        "arvore-mcp-servers",
-        "bug-jar",
-        "hive-extensions",
-        "leaf"
-      ],
-      "name": "Mateus",
-      "avatar": "https://avatars.githubusercontent.com/u/83185607?v=4",
-      "url": "https://github.com/coutinhomm"
     },
     {
       "login": "anderkonzen",
@@ -214,6 +235,16 @@
       "name": "Jones",
       "avatar": "https://avatars.githubusercontent.com/u/8527697?v=4",
       "url": "https://github.com/jsvitolo"
+    },
+    {
+      "login": "manfredini-breno",
+      "contributions": 3,
+      "repositories": [
+        "screenbook"
+      ],
+      "name": "Breno M.",
+      "avatar": "https://avatars.githubusercontent.com/u/208813900?v=4",
+      "url": "https://github.com/manfredini-breno"
     },
     {
       "login": "henriqueberlesi",
