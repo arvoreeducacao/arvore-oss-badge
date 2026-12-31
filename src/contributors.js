@@ -30,7 +30,7 @@ async function paged(url) {
 export async function publicRepositories(org) {
   const repos = await paged(`${API}/orgs/${org}/repos?type=public&per_page=100`)
   return repos
-    .filter((repo) => !repo.fork && !repo.archived && !repo.private)
+    .filter((repo) => !repo.fork && !repo.private)
     .map((repo) => ({ org, name: repo.name }))
 }
 
